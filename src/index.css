@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.to-do-list {
+    text-align: center;
+    margin-top: 80px;
+    padding: 20px;
+}
+
+/* Title */
+h1 {
+    font-size: 3.5rem;
+    color: #f8fafc;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+/* Input + button row */
+input[type="text"] {
+    font-size: 1.2rem;
+    padding: 12px 15px;
+    width: 300px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: #111827;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+input[type="text"]:focus {
+    transform: scale(1.03);
+}
+
+/* Base button style */
+button {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px 16px;
+    margin-left: 10px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Add button */
+.add-button {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.add-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(34, 197, 94, 0.4);
+}
+
+/* Center container properly */
+ol {
+    padding: 0;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Task card - FIXED CENTER + MODERN LOOK */
+li {
+    list-style: none;
+    font-size: 1.2rem;
+    font-weight: 700; /* 👈 makes text bold */
+    padding: 16px 18px;
+    margin: 12px 0;
+    width: 45%; /* 👈 controls centered card width */
+    min-width: 320px;
+
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+li:hover {
+    transform: translateY(-3px);
+}
+
+/* Task text */
+.text {
+    flex: 1;
+    text-align: left;
+    color: #111827;
+    font-size: 1.7rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600; /* 👈 extra clarity */
+    padding-left: 10px;
+}
+
+/* Delete button */
+.delete-button {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.delete-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(239, 68, 68, 0.4);
+}
+
+/* Move buttons */
+.move-button {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.move-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(59, 130, 246, 0.4);
+}
